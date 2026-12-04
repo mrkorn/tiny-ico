@@ -52,6 +52,7 @@ app_data/
 
 # ignore repository root only
 /factory/
+/publish/
 
 # Other
 .env
